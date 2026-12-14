@@ -1,8 +1,8 @@
 {
-  "versionCode": 89,
-  "versionName": "1.9.43",
-  "apkUrl": "https://github.com/18902573034y-source/muse-android-updates/releases/download/v1.9.43-code89/Muse-native-1.9.43-code89-fastRelease.apk",
-  "sha256": "0638cc72263fc0de8b5e01b17bc94edcecdd6d84dc149ccbce8a96f6c40056c8",
-  "releaseNotes": "Muse Native 1.9.43（code 89）；优化花瓣应用图标。",
+  "versionCode": 91,
+  "versionName": "1.9.45",
+  "apkUrl": "https://github.com/18902573034y-source/muse-android-updates/releases/download/v1.9.45-code91/Muse-native-1.9.45-code91-fastRelease.apk",
+  "sha256": "513eb085842bf7446523b9e25f0c4a6c939ec7aa4e26010e03af86bbcf09cbdc",
+  "releaseNotes": "Muse Native 1.9.45（code 91）；调整思考强度英文档位与滑块回弹效果。",
   "forceUpdate": false
 }
