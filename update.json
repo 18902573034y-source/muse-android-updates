@@ -1,8 +1,8 @@
 {
-  "versionCode": 88,
-  "versionName": "1.9.42",
-  "apkUrl": "https://github.com/18902573034y-source/muse-android-updates/releases/download/v1.9.42-code88/Muse-native-1.9.42-code88-fastRelease.apk",
-  "sha256": "2ab289410095d491f2ee01b4d223056ac9dcae1f5fa0a950092313287d42df41",
-  "releaseNotes": "Muse Native 1.9.42（code 88）；新增花瓣应用图标。",
+  "versionCode": 89,
+  "versionName": "1.9.43",
+  "apkUrl": "https://github.com/18902573034y-source/muse-android-updates/releases/download/v1.9.43-code89/Muse-native-1.9.43-code89-fastRelease.apk",
+  "sha256": "0638cc72263fc0de8b5e01b17bc94edcecdd6d84dc149ccbce8a96f6c40056c8",
+  "releaseNotes": "Muse Native 1.9.43（code 89）；优化花瓣应用图标。",
   "forceUpdate": false
 }
