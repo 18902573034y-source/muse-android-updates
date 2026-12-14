@@ -1,8 +1,8 @@
 {
-  "versionCode": 84,
-  "versionName": "1.9.38",
-  "apkUrl": "https://github.com/18902573034y-source/muse-android-updates/releases/download/v1.9.38-code84/Muse-native-1.9.38-code84-fastRelease.apk",
-  "sha256": "c28acdd181194c89f7c6781c30fad2562f906b7110f4de013d11c412d7467055",
-  "releaseNotes": "Muse Native 1.9.38（code 84）；头像裁剪修复。",
+  "versionCode": 85,
+  "versionName": "1.9.39",
+  "apkUrl": "https://github.com/18902573034y-source/muse-android-updates/releases/download/v1.9.39-code85/Muse-native-1.9.39-code85-fastRelease.apk",
+  "sha256": "e905e1f30706de1d14b79ff96f568c07b3f2af829d16343269841baec2ea80c5",
+  "releaseNotes": "Muse Native 1.9.39（code 85）；底部导航和头像崩溃修复。",
   "forceUpdate": false
 }
