@@ -1,8 +1,8 @@
 {
-  "versionCode": 91,
-  "versionName": "1.9.45",
-  "apkUrl": "https://github.com/18902573034y-source/muse-android-updates/releases/download/v1.9.45-code91/Muse-native-1.9.45-code91-fastRelease.apk",
-  "sha256": "513eb085842bf7446523b9e25f0c4a6c939ec7aa4e26010e03af86bbcf09cbdc",
-  "releaseNotes": "Muse Native 1.9.45（code 91）；调整思考强度英文档位与滑块回弹效果。",
+  "versionCode": 92,
+  "versionName": "1.9.46",
+  "apkUrl": "https://github.com/18902573034y-source/muse-android-updates/releases/download/v1.9.46-code92/Muse-native-1.9.46-code92-fastRelease.apk",
+  "sha256": "ab3adfdb299fb94d1b87ee8bd1e6e4c9a777c1453958b4850fa996b91716fcbd",
+  "releaseNotes": "Muse Native 1.9.46（code 92）；将思考强度滑块移至独立子页并调整布局。",
   "forceUpdate": false
 }
