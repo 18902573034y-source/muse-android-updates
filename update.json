@@ -1,8 +1,8 @@
 {
-  "versionCode": 92,
-  "versionName": "1.9.46",
-  "apkUrl": "https://github.com/18902573034y-source/muse-android-updates/releases/download/v1.9.46-code92/Muse-native-1.9.46-code92-fastRelease.apk",
-  "sha256": "ab3adfdb299fb94d1b87ee8bd1e6e4c9a777c1453958b4850fa996b91716fcbd",
-  "releaseNotes": "Muse Native 1.9.46（code 92）；将思考强度滑块移至独立子页并调整布局。",
+  "versionCode": 93,
+  "versionName": "1.9.47",
+  "apkUrl": "https://github.com/18902573034y-source/muse-android-updates/releases/download/v1.9.47-code93/Muse-native-1.9.47-code93-fastRelease.apk",
+  "sha256": "4e57bb4411b1f1b85428a65aed70391e2213f5401310467e80cbdb799f58d29a",
+  "releaseNotes": "Muse Native 1.9.47（code 93）；在当前模型行加入思考强度滑块并调整模型选择面板。",
   "forceUpdate": false
 }
