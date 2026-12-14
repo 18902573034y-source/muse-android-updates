@@ -1,8 +1,8 @@
 {
-  "versionCode": 83,
-  "versionName": "1.9.37",
-  "apkUrl": "https://github.com/18902573034y-source/muse-android-updates/releases/download/v1.9.37-code83/Muse-native-1.9.37-code83-fastRelease.apk",
-  "sha256": "da803638b7141ff13d4c936355ca40b50c555537dbaed34026a09b969d657d14",
-  "releaseNotes": "Muse Native 1.9.37（code 83）；底部导航滑动交互更新。",
+  "versionCode": 84,
+  "versionName": "1.9.38",
+  "apkUrl": "https://github.com/18902573034y-source/muse-android-updates/releases/download/v1.9.38-code84/Muse-native-1.9.38-code84-fastRelease.apk",
+  "sha256": "c28acdd181194c89f7c6781c30fad2562f906b7110f4de013d11c412d7467055",
+  "releaseNotes": "Muse Native 1.9.38（code 84）；头像裁剪修复。",
   "forceUpdate": false
 }
